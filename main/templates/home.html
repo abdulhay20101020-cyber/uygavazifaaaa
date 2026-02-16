@@ -1,0 +1,17 @@
+<h2>Course List</h2>
+<ul>
+    {% for course in courses %}
+        <li>
+            <a href="/course/{{ course.id }}/">{{ course.name }} - {{ course.price }}</a>
+        </li>
+    {% endfor %}
+</ul>
+
+<h2>Student List</h2>
+<ul>
+    {% for student in students %}
+        <li>
+            <a href="/student/{{ student.id }}/">{{ student.full_name }}</a>
+        </li>
+    {% endfor %}
+</ul>

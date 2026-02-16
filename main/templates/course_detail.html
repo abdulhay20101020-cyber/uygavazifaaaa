@@ -1,0 +1,13 @@
+<h2>{{ course.name }}</h2>
+<p>Price: {{ course.price }}</p>
+
+<h3>Students in this course:</h3>
+<ul>
+    {% for student in students %}
+        <li>
+            <a href="/student/{{ student.id }}/">{{ student.full_name }}</a>
+        </li>
+    {% endfor %}
+</ul>
+
+<a href="/">Back</a>
